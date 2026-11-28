@@ -41,7 +41,8 @@
     <li><a href="#video"><span>03</span>Video</a></li>
     <li><a href="#system"><span>04</span>System</a></li>
     <li><a href="#features"><span>05</span>Features</a></li>
-    <li><a href="#cite"><span>06</span>Cite</a></li>
+    <li><a href="#results"><span>06</span>Results</a></li>
+    <li><a href="#cite"><span>07</span>Cite</a></li>
   </ol>
 </nav>
 
@@ -398,9 +399,178 @@
     </div>
   </section>
 
+  <section class="sec wrap" id="results">
+    <header class="sec-head reveal">
+      <span class="kicker">06 · Results</span>
+      <h2>Comparing five configurations on 14 problems.</h2>
+      <p class="lede">
+        In the desktop user ablation study, configuration A scored 8 or more on all 14 problems,
+        with the fewest user prompts (1.63) and the least recorded time (283.6 s).
+      </p>
+    </header>
+
+    <figure class="card results-card reveal">
+      <div class="heat-scroll" role="region" aria-label="Score by problem, scrolls sideways on small screens" tabindex="0">
+        <table class="heat">
+          <caption class="sr-only">Score from 0 to 10 for configurations A to E on problems P1 to P14</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="corner">Score by problem (0–10)</th>
+              <th scope="col"><b>P1</b><small>Build from scratch</small></th>
+              <th scope="col"><b>P2</b><small>Build from scratch</small></th>
+              <th scope="col"><b>P3</b><small>Creative scene</small></th>
+              <th scope="col"><b>P4</b><small>Build from scratch</small></th>
+              <th scope="col"><b>P5</b><small>Creative scene</small></th>
+              <th scope="col"><b>P6</b><small>Creative scene</small></th>
+              <th scope="col"><b>P7</b><small>Logic completion</small></th>
+              <th scope="col"><b>P8</b><small>Logic completion</small></th>
+              <th scope="col"><b>P9</b><small>Logic completion</small></th>
+              <th scope="col"><b>P10</b><small>Debug and repair</small></th>
+              <th scope="col"><b>P11</b><small>Debug and repair</small></th>
+              <th scope="col"><b>P12</b><small>Debug and repair</small></th>
+              <th scope="col"><b>P13</b><small>Visual scripting</small></th>
+              <th scope="col"><b>P14</b><small>Visual scripting</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span class="key k-a">A</span>Ours 5.6</th>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#5c9f92;color:#14151a">8.9</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#2d8373;color:#ffffff">9.75</td>
+              <td style="background:#408e80;color:#ffffff">9.4</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="key k-b">B</span>Ours 5.6, no scene planning</th>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#b5d4c5;color:#14151a">7.1</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#72ada0;color:#14151a">8.5</td>
+              <td style="background:#cfdec7;color:#14151a">6.2</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="key k-c">C</span>Ours 4o</th>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#f6e1ca;color:#14151a">3.33</td>
+              <td style="background:#76b0a3;color:#14151a">8.42</td>
+              <td style="background:#c1d8c6;color:#14151a">6.7</td>
+              <td style="background:#cfdec7;color:#14151a">6.2</td>
+              <td style="background:#80b6a9;color:#14151a">8.25</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#f3c6c6;color:#14151a">0</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#f6e1ca;color:#14151a">3.33</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#7bb3a6;color:#14151a">8.33</td>
+              <td style="background:#dae2c7;color:#14151a">5.83</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="key k-d">D</span>GenAssist 5.6</th>
+              <td style="background:#f5e5ca;color:#14151a">3.84</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#9bc7bb;color:#14151a">7.75</td>
+              <td style="background:#7ab2a5;color:#14151a">8.35</td>
+              <td style="background:#f5e5ca;color:#14151a">3.9</td>
+              <td style="background:#c7dbc6;color:#14151a">6.5</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#f6d8ca;color:#14151a">2</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#f3ecc9;color:#14151a">5</td>
+              <td style="background:#f6d8ca;color:#14151a">2</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#7bb3a6;color:#14151a">8.33</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="key k-e">E</span>Ours without visual scripting</th>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#61a395;color:#14151a">8.8</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#388a7b;color:#ffffff">9.54</td>
+              <td style="background:#549b8d;color:#14151a">9.04</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#1f7a6a;color:#ffffff">10</td>
+              <td style="background:#9ac5ba;color:#14151a">7.78</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="bars">
+        <div class="bar-chart" role="group" aria-labelledby="rc1">
+          <h3 id="rc1">Problems scoring ≥ 8 (%)</h3>
+          <div class="plot"><div class="plot-in">
+            <div class="bar k-a" style="height:100%" role="img" aria-label="A: 100.0"><span>100.0</span></div>
+            <div class="bar k-b" style="height:85.7%" role="img" aria-label="B: 85.7"><span>85.7</span></div>
+            <div class="bar k-c" style="height:57.1%" role="img" aria-label="C: 57.1"><span>57.1</span></div>
+            <div class="bar k-d" style="height:50%" role="img" aria-label="D: 50.0"><span>50.0</span></div>
+            <div class="bar k-e" style="height:92.9%" role="img" aria-label="E: 92.9"><span>92.9</span></div>
+          </div></div>
+          <div class="xl"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div>
+        </div>
+        <div class="bar-chart" role="group" aria-labelledby="rc2">
+          <h3 id="rc2">Mean user prompts per problem</h3>
+          <div class="plot"><div class="plot-in">
+            <div class="bar k-a" style="height:40.75%" role="img" aria-label="A: 1.63"><span>1.63</span></div>
+            <div class="bar k-b" style="height:51.25%" role="img" aria-label="B: 2.05"><span>2.05</span></div>
+            <div class="bar k-c" style="height:79.75%" role="img" aria-label="C: 3.19"><span>3.19</span></div>
+            <div class="bar k-d" style="height:66.75%" role="img" aria-label="D: 2.67"><span>2.67</span></div>
+            <div class="bar k-e" style="height:71.25%" role="img" aria-label="E: 2.85"><span>2.85</span></div>
+          </div></div>
+          <div class="xl"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div>
+        </div>
+        <div class="bar-chart" role="group" aria-labelledby="rc3">
+          <h3 id="rc3">Mean recorded time (seconds)</h3>
+          <div class="plot"><div class="plot-in">
+            <div class="bar k-a" style="height:70.9%" role="img" aria-label="A: 283.6"><span>283.6</span></div>
+            <div class="bar k-b" style="height:74.53%" role="img" aria-label="B: 298.1"><span>298.1</span></div>
+            <div class="bar k-c" style="height:89.4%" role="img" aria-label="C: 357.6"><span>357.6</span></div>
+            <div class="bar k-d" style="height:86.1%" role="img" aria-label="D: 344.4"><span>344.4</span></div>
+            <div class="bar k-e" style="height:83%" role="img" aria-label="E: 332.0"><span>332.0</span></div>
+          </div></div>
+          <div class="xl"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div>
+        </div>
+      </div>
+      <figcaption>
+        <strong>Figure 1. Desktop user ablation study: configuration comparison across 14 benchmark problems.</strong>
+        <em>Top:</em> score (0–10) of each configuration on each problem; darker green means a higher score,
+        and the task type is given under each problem number. <em>Bottom:</em> share of problems scoring &ge; 8,
+        mean user prompts per problem, and mean recorded time in seconds, for each configuration.
+        <strong>A</strong> Ours 5.6; <strong>B</strong> Ours 5.6, no scene planning; <strong>C</strong> Ours 4o;
+        <strong>D</strong> GenAssist 5.6; <strong>E</strong> Ours without visual scripting. 5.6 and 4o denote
+        GPT 5.6 and GPT 4o. The scoring protocol, number of participants and metric definitions are in the paper.
+      </figcaption>
+    </figure>
+  </section>
+
   <section class="sec wrap" id="cite">
     <header class="sec-head reveal">
-      <span class="kicker">06 · Citation</span>
+      <span class="kicker">07 · Citation</span>
       <h2>Cite this work.</h2>
     </header>
     <div class="cite-card reveal">
