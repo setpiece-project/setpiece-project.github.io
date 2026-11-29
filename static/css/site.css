@@ -968,6 +968,7 @@ dialog.lightbox img { width: 100%; height: auto; max-height: calc(94vh - 20px); 
 .heat {
   width: 100%;
   min-width: 940px;
+  table-layout: fixed;   /* every problem column gets the same width, so labels wrap the same way */
   border-collapse: separate;
   border-spacing: 3px;
   font-variant-numeric: tabular-nums;
@@ -982,7 +983,7 @@ dialog.lightbox img { width: 100%; height: auto; max-height: calc(94vh - 20px); 
 
 .heat thead th b { display: block; font-size: 13px; font-weight: 600; color: var(--ink); }
 .heat thead th small { display: block; margin-top: 2px; font-size: 10.5px; line-height: 1.25; color: var(--muted); font-weight: 400; }
-.heat thead .corner { width: 214px; text-align: left; padding-left: 2px; font: 600 12px var(--mono); letter-spacing: 0.04em; color: var(--muted); vertical-align: bottom; }
+.heat thead .corner { width: 196px; text-align: left; padding-left: 2px; font: 600 12px var(--mono); letter-spacing: 0.04em; color: var(--muted); vertical-align: bottom; }
 
 .heat tbody th {
   position: sticky;
