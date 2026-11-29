@@ -433,6 +433,7 @@ kbd {
 }
 
 .teaser { margin-top: 8px; }
+.teaser .media-card { max-width: 860px; margin-left: auto; margin-right: auto; }
 figure { margin: 0; }
 
 /* ---------- Sections ---------- */
